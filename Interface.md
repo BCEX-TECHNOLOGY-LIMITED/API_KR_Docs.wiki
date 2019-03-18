@@ -4,21 +4,21 @@
 자산 | <a href="#잔고확인">POST /api_market/getBalance</a> | 잔고확인
 거래코인정보 | <a href="#코인 정밀도">GET /api_market/getTokenPrecision</a> | 코인 정밀도
 시장시세 | <a href="#K라인">GET /api_market/apiKline</a> | K라인
-시장시세 | <a href="#symbol 24시간 시세">GET /api_market/getTradeLists</a> | symbol 24시간 시세(api_key 전달 요청)
-시장시세 | <a href="#symbol 별 최신 체결내역">GET /api_market/getLatestTradeByPair</a> | symbol 별 최신 체결내역 수신
-시장시세 | <a href="#symbol 별 최근 체결내역 일괄 수신">GET /api_market/getDataOfTradesLatest</a> |  symbol 별 최근 체결내역 일괄 수신
-시장시세 | <a href="#symbol 별 시장심도">GET /api_market/market/depth</a> | symbol 별 시장심도
-시장시세 | <a href="#symbol 별 현재가">GET /api_market/getLatestPrice</a> | symbol 별 현재가
+시장시세 | <a href="#symbol-24시간-시세">GET /api_market/getTradeLists</a> | symbol 24시간 시세(api_key 전달 요청)
+시장시세 | <a href="#symbol-별-최신-체결내역-수신">GET /api_market/getLatestTradeByPair</a> | symbol 별 최신 체결내역 수신
+시장시세 | <a href="#symbol-별-최근-체결내역-일괄-수신">GET /api_market/getDataOfTradesLatest</a> |  symbol 별 최근 체결내역 일괄 수신
+시장시세 | <a href="#symbol-별-시장심도">GET /api_market/market/depth</a> | symbol 별 시장심도
+시장시세 | <a href="#symbol-별-현재가">GET /api_market/getLatestPrice</a> | symbol 별 현재가
 회원주문정보 | <a href="#주문하기">POST /api_market/placeOrder</a> | 주문하기
-회원주문정보 | <a href="#대량 주문">POST /api_market/batchPlaceOrder</a> | 대량 주문
-회원주문정보 | <a href="#주문번호로 대량 주문조회">POST /api_market/getOrdersByOrderNo</a> | 주문번호로 대량 주문조회
+회원주문정보 | <a href="#대량-주문">POST /api_market/batchPlaceOrder</a> | 대량 주문
+회원주문정보 | <a href="#주문번호로-대량-주문조회">POST /api_market/getOrdersByOrderNo</a> | 주문번호로 대량 주문조회
 회원주문정보 | <a href="#주문취소">POST /api_market/cancelOrder</a> | 주문취소
-회원주문정보 | <a href="#주문번호로 대량 주문취소 ">POST /api_market/batchCancelOrder </a>| 주문번호로 대량 주문취소
-회원주문정보 | <a href="#주문 조회">POST /api_market/getOrderByOrderNo</a> | 주문 조회
-회원주문정보 | <a href="#회원 주문내역 수신">POST /api_market/getOrders</a> | 회원 주문내역 수신
-회원주문정보 | <a href="#회원 미체결 주문내역 수신">POST /api_market/getOrders</a> | 회원 미체결 주문내역 수신
-회원주문정보 | <a href="#회원 체결내역 수신">POST /api_market/getTrades</a> | 회원 체결내역 수신
-회원주문정보 | <a href="#symbol 별 일괄 체결내역 수신">POST /api_market/getTrades</a> | symbol 별 일괄 체결내역 수신
+회원주문정보 | <a href="#주문번호로-대량-주문취소 ">POST /api_market/batchCancelOrder </a>| 주문번호로 대량 주문취소
+회원주문정보 | <a href="#주문-조회">POST /api_market/getOrderByOrderNo</a> | 주문 조회
+회원주문정보 | <a href="#회원-주문내역-수신">POST /api_market/getOrders</a> | 회원 주문내역 수신
+회원주문정보 | <a href="#회원-미체결-주문내역-수신">POST /api_market/getOrders</a> | 회원 미체결 주문내역 수신
+회원주문정보 | <a href="#회원-체결내역-수신">POST /api_market/getTrades</a> | 회원 체결내역 수신
+회원주문정보 | <a href="#symbol-별-일괄-체결내역-수신">POST /api_market/getTrades</a> | symbol 별 일괄 체결내역 수신
 입출금 | <a href="#입금내역">POST /api_market/searchDepositlList</a> | 입금내역
 입출금 | <a href="#출금내역">POST /api_market/searchWithdrawlList</a> | 출금내역
 
@@ -448,7 +448,7 @@ limit | 예 | string | 수량 | |
 }
 
 ```
-## <span id='trade'>symbol 별 최신 체결내역</span>
+## <span id='trade'>symbol 별 최신 체결내역 수신</span>
 ### GET /api_market/getLatestTradeByPair
 
 **Request 파라미터**
@@ -1444,7 +1444,7 @@ token | 아니요 | string | 코인 | |
         }
 
 ```
-## <span id='searchDepositList'>입금내역 조회</span>
+## <span id='searchDepositList'>입금내역</span>
 ### POST /api_market/searchDepositList
 
 **Request 파라미터**
@@ -1520,7 +1520,7 @@ end_time | 예 | string | 종료시간 ， 예 2018-08-31 17:59:33， 비어도 
                   "updated_at": 업데이트 시간
         }
 ```
-## <span id='searchWithdrawalList'>출금내역 받기</span>
+## <span id='searchWithdrawalList'>출금내역</span>
 ### POST /api_market/searchWithdrawalList
 
 **Request 파라미터**
