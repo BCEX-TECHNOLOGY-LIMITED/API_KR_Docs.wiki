@@ -491,7 +491,7 @@ token | 예 | string | 코인 | |
     }
 ]
 ```
-## <span id='getDataOfTradesLatest'>symbol 별 최근 체결내역 일괄 주문</span>
+## <span id='getDataOfTradesLatest'>symbol 별 최근 체결내역 일괄 수신</span>
 ### GET /api_market/getDataOfTradesLatest
 
 **Request 파라미터**
@@ -746,7 +746,7 @@ amount | 예 | string | 수량 | |
         "updated_at": 업데이트 시간
     }
 ```
-## <span id='batchPlaceOrder'> 대량 주문</span>
+## <span id='batchPlaceOrder'>대량 주문</span>
 ### POST /api_market/batchPlaceOrder
 
 **Request 파라미터**
