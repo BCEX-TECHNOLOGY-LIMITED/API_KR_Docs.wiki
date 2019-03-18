@@ -5,7 +5,7 @@
 거래코인정보 | <a href="#코인 정밀도">GET /api_market/getTokenPrecision</a> | 코인 정밀도
 시장시세 | <a href="#K라인">GET /api_market/apiKline</a> | K라인
 시장시세 | <a href="#symbol 24시간 시세">GET /api_market/getTradeLists</a> | symbol 24시간 시세(api_key 전달 요청)
-시장시세 | <a href="#symbol 별 최신 체결내역 수신">GET /api_market/getLatestTradeByPair</a> | symbol 별 최신 체결내역 수신
+시장시세 | <a href="#symbol 별 최신 체결내역">GET /api_market/getLatestTradeByPair</a> | symbol 별 최신 체결내역 수신
 시장시세 | <a href="#symbol 별 최근 체결내역 일괄 수신">GET /api_market/getDataOfTradesLatest</a> |  symbol 별 최근 체결내역 일괄 수신
 시장시세 | <a href="#symbol 별 시장심도">GET /api_market/market/depth</a> | symbol 별 시장심도
 시장시세 | <a href="#symbol 별 현재가">GET /api_market/getLatestPrice</a> | symbol 별 현재가
