@@ -1,3 +1,4 @@
+## 인증 정보
 보안을 위해 시세API외의 API request는 필수적으로 sign 계산을 진행해야 합니다. 승인이 필요한 API request는 아래와 같이 구성됩니다.
 
  - 메소드 요청 주소는 액세스 서버 주소이며, 그 뒤에 메소드 이름을 추가합니다, 예를 들면api.bcex.vip/api_market/getBalance.	
