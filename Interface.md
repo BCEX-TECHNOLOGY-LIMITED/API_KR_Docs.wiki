@@ -8,6 +8,7 @@
 시장시세 | <a href="#symbol-별-최신-체결내역-수신">GET /api_market/getLatestTradeByPair</a> | symbol 별 최신 체결내역 수신
 시장시세 | <a href="#symbol-별-최근-체결내역-일괄-수신">GET /api_market/getDataOfTradesLatest</a> |  symbol 별 최근 체결내역 일괄 수신
 시장시세 | <a href="#symbol-별-시장심도">GET /api_market/market/depth</a> | symbol 별 시장심도
+시장시세 | <a href="#개당-symbol매수(매도)1호가">GET /api_market/buyAndSellOnePrice</a> | 개당 symbol매수(매도)1호가
 시장시세 | <a href="#symbol-별-현재가">GET /api_market/getLatestPrice</a> | symbol 별 현재가
 회원주문정보 | <a href="#주문하기">POST /api_market/placeOrder</a> | 주문하기
 회원주문정보 | <a href="#대량-주문">POST /api_market/batchPlaceOrder</a> | 대량 주문
@@ -592,6 +593,32 @@ token | 예 | string | 코인 | |
                 "2.3"    //수량
             ]
         ]
+}
+```
+## <span id='buyAndSellOnePrice'>개당 symbol매수(매도)1호가</span>
+### GET /api_market/buyAndSellOnePrice
+ 
+**Request 파라미터**
+ 
+파라미터 명칭| 필수여부 | 데이터 유형 | 기술 | 초기값 | 값의범위
+---|---|---|---|---|---
+market | 예 | string | 마켓 | | 
+token | 예 | string | 코인 | | 
+ 
+**Response 파라미터**
+ 
+```
+{
+    "buy": "0.02657781",
+    "sell": "1.1998887"
+}
+```
+**data설명**
+ 
+```
+{
+    "buy": "0.02657781", //매수 최고가
+    "sell": "1.1998887"  //매도 최저가
 }
 ```
 
