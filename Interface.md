@@ -4,6 +4,7 @@
 자산 | <a href="#잔고확인">POST /api_market/getBalance</a> | 잔고확인
 거래코인정보 | <a href="#코인 정밀도">GET /api_market/getTokenPrecision</a> | 코인 정밀도
 시장시세 | <a href="#K라인">GET /api_market/apiKline</a> | K라인
+시장시세 | <a href="#K라인">GET /rt/kline</a> | K라인(최신 포함)
 시장시세 | <a href="#symbol-24시간-시세">GET /api_market/getTradeLists</a> | symbol 24시간 시세(api_key 전달 요청)
 시장시세 | <a href="#symbol-별-최신-체결내역-수신">GET /api_market/getLatestTradeByPair</a> | symbol 별 최신 체결내역 수신
 시장시세 | <a href="#symbol-별-최근-체결내역-일괄-수신">GET /api_market/getDataOfTradesLatest</a> |  symbol 별 최근 체결내역 일괄 수신
@@ -138,6 +139,62 @@ time_type | 예 | string | K라인 유형 | | 1、5、10、15、30、60、240、
 market | 예 | string | 마켓 | | 
 token | 예 | string | 코인 | | 
 limit | 예 | string | 수량 | | 
+
+**Reponse 파라미터**
+
+```
+{
+    "code": 0,
+    "msg": "success",
+    "data": [
+        {
+            "amount": "1",
+            "c_price": "100",
+            "o_price": "100",
+            "min_price": "100",
+            "max_price": "100",
+            "volume": "0",
+            "timestamp": 1535618520000
+        },
+        {
+            "amount": "1",
+            "c_price": "100",
+            "o_price": "100",
+            "min_price": "100",
+            "max_price": "100",
+            "volume": "0",
+            "timestamp": 1535618580000
+        }
+    ]
+}
+```
+**data설명**
+
+```
+    "data": [
+        {
+            "amount": 거래량,
+            "c_price": 전일종가,
+            "o_price": 시초가,
+            "min_price": 최저가,
+            "max_price": 최고가,
+            "volume": 거래금액,
+            "timestamp": 시간
+        }
+    ]
+```
+## <span id='apiKline'>K라인(최신 포함)</span>
+### GET /rt/kline
+
+**Request 파라미터**
+
+파라미터 명칭 | 필수 여부 | 데이터 유형 | 기술 | 초기값 | 값의 범위
+---|---|---|---|---|---
+time_type | 예 | string | K라인 유형 | | 1、5、10、15、30、60、240、1440、10080、43200 
+market | 예 | string | 마켓 | | 
+token | 예 | string | 코인 | | 
+limit | 예 | string | 수량 | | 
+X-Forwarded-Host | 예 | string | 청구서 머리글 | header | 
 
 **Reponse 파라미터**
 
