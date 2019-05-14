@@ -194,7 +194,7 @@ time_type | 예 | string | K라인 유형 | | 1、5、10、15、30、60、240、
 market | 예 | string | 마켓 | | 
 token | 예 | string | 코인 | | 
 limit | 예 | string | 수량 | | 
-X-Forwarded-Host | 예 | string | 청구서 머리글 | header | 
+X-Forwarded-Host | 예 | string | 청구서 머리글 | | header
 
 **Reponse 파라미터**
 
