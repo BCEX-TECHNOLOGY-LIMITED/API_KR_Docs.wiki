@@ -183,7 +183,7 @@ limit | 예 | string | 수량 | |
         }
     ]
 ```
-## <span id='apiKline'>K라인(최신 포함)</span>
+## <span id='apiKline'>K라인(최신-포함)</span>
 ### GET /rt/kline
 
 **Request 파라미터**
